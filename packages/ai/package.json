@@ -20,7 +20,7 @@
   "dependencies": {
     "@tavily/core": "^0.7.6",
     "openai": "^6.46.0",
-    "zod": "^4.1.13"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
